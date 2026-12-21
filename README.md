@@ -2,6 +2,13 @@
 
 Style [HuxerUI](https://github.com/HuxerUI/HuxerUI) views with packaged CSS classes or inline declarations. Lib-CSS translates CSS into HuxerUI modifiers that participate in the view's normal layout and drawing.
 
+## Showcase
+
+![A festival pass changes gradient, corner radius, shadow and rotation as the CSS declarations update below it.](docs/showcase/css-studio.webp)
+
+Choose a gradient in the [playground](examples/preview) and drag the sliders to style a festival pass.
+The preview applies the CSS shown below the card. Select **Reset** to restore the original design.
+
 ## Integration
 
 Lib-CSS uses C++20 and CMake 3.20 or later. Build it against a HuxerUI SDK or source checkout that provides `ModifierContext::Apply()`.

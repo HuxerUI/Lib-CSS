@@ -412,11 +412,13 @@ View NativeFeedback(View control) {
                                    .corner_radii = CornerRadii{2.0F, 4.0F, 2.0F, 4.0F},
                                    .placement = IndicationPlacement::BehindContent,
                                    .enter = SnapSpec{}, .exit = SnapSpec{}},
-          .hover = IndicationLayer{.fill = blue, .placement = IndicationPlacement::BehindContent,
-                                   .enter = SnapSpec{}, .exit = SnapSpec{}, .foreground = Color::Rgb(193, 223, 237)},
-          .press = IndicationLayer{.fill = green, .border = Border{.color = Color::Transparent(), .width = 0.0F},
+          .hover = IndicationLayer{.fill = blue, .foreground = Color::Rgb(193, 223, 237),
                                    .placement = IndicationPlacement::BehindContent,
-                                   .enter = SnapSpec{}, .exit = SnapSpec{}, .foreground = Color::Black()},
+                                   .enter = SnapSpec{}, .exit = SnapSpec{}},
+          .press = IndicationLayer{.fill = green, .foreground = Color::Black(),
+                                   .border = Border{.color = Color::Transparent(), .width = 0.0F},
+                                   .placement = IndicationPlacement::BehindContent,
+                                   .enter = SnapSpec{}, .exit = SnapSpec{}},
       }
   ));
 }

@@ -426,12 +426,12 @@ CornerRadii ParseCornerRadii(const Declaration& declaration) {
 Border ParseBorder(const Declaration& declaration) {
   const auto values = declaration.Arguments();
   if (values.size() == 1 && MatchesKeyword(values.front().text, "none")) {
-    return {.color = Color::Transparent(), .width = 0.0F};
+    return Border(Color::Transparent(), 0.0F);
   }
   if (values.size() != 3 || !MatchesKeyword(values[1].text, "solid")) {
     Invalid(declaration.name, "expected '<width> solid <color>' or none");
   }
-  return {.color = ParseColor(values[2]), .width = ParseLength(values[0])};
+  return Border(ParseColor(values[2]), ParseLength(values[0]));
 }
 
 Shadow ParseShadow(const Declaration& declaration) {

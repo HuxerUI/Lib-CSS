@@ -138,7 +138,7 @@ View NativeDetails() {
             .min_height = 90.0F, .max_height = 110.0F},
       Padding(EdgeInsets{1.0F, 2.0F, 3.0F, 4.0F}),
       Background(Color::Rgba32(0x11668844)),
-      Border{.color = Color::Black(), .width = 2.0F},
+      Border(Color::Black(), 2.0F),
       CornerRadius(0.0F)
   ).Key("details"));
 }
@@ -204,7 +204,7 @@ View CssPaint() {
     )")),
     Tile().With(
         CornerRadius(1.0F),
-        Border{.color = Color::Black()},
+        Border(Color::Black()),
         Shadow{.color = Color::Black(), .blur_radius = 2.0F},
         Css("background: hsl(.5turn 100% 50%); border-radius: 1px 2px 3px 4px; border: none; box-shadow: none")
     ),
@@ -221,7 +221,7 @@ View NativePaint() {
   return Column {
     Tile().With(
         Background(Color::Rgb(255, 128, 0, 0.25F)),
-        Border{.color = Color::Rgb(0, 255, 0), .width = 2.0F},
+        Border(Color::Rgb(0, 255, 0), 2.0F),
         CornerRadius(3.0F, 7.0F, 3.0F, 7.0F),
         Shadow{.color = Color::Rgb(0, 0, 0, 0.25F), .offset = {-2.0F, 4.0F}, .blur_radius = 8.0F, .spread = -1.0F}
     ),
@@ -405,10 +405,10 @@ View CssFeedback(View control, bool click_first) {
 View NativeFeedback(View control) {
   return FeedbackPage(std::move(control).OnClick([] {}).With(
       Background(Color::Black()),
-      Border{.color = Color::White(), .width = 1.0F},
+      Border(Color::White(), 1.0F),
       Foreground(Color::White()),
       Indication{
-          .focus = IndicationLayer{.border = Border{.color = Color::White(), .width = 2.0F},
+          .focus = IndicationLayer{.border = Border(Color::White(), 2.0F),
                                    .corner_radii = CornerRadii{2.0F, 4.0F, 2.0F, 4.0F},
                                    .placement = IndicationPlacement::BehindContent,
                                    .enter = SnapSpec{}, .exit = SnapSpec{}},
@@ -416,7 +416,7 @@ View NativeFeedback(View control) {
                                    .placement = IndicationPlacement::BehindContent,
                                    .enter = SnapSpec{}, .exit = SnapSpec{}},
           .press = IndicationLayer{.fill = green, .foreground = Color::Black(),
-                                   .border = Border{.color = Color::Transparent(), .width = 0.0F},
+                                   .border = Border(Color::Transparent(), 0.0F),
                                    .placement = IndicationPlacement::BehindContent,
                                    .enter = SnapSpec{}, .exit = SnapSpec{}},
       }

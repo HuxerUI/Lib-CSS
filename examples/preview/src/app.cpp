@@ -49,7 +49,7 @@ View Sample(std::string_view title, std::string_view declaration, View content) 
       Spacing(10.0F),
       CrossAlign(CrossAxisAlignment::Start),
       Background(Color::White()),
-      Border{.color = Color::Rgb(220, 228, 239)},
+      Border(Color::Rgb(220, 228, 239)),
       CornerRadius(12.0F)
   );
 }

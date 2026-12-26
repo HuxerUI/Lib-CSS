@@ -15,4 +15,6 @@ export import huxerui;
 
 export namespace huxerui::css {
     using huxerui::css::Css;
+    using huxerui::css::CssClass;
+    using huxerui::css::InstallStyleSheet;
 }

@@ -14,7 +14,7 @@ id        = "org.huxerui.css"
 namespace = "huxerui::css"
 
 [dependencies]
-huxerui.huxerui = "0.9.5"
+huxerui.huxerui = "0.9.6"
 
 [targets.huxerui_css]
 kind = "lib"
